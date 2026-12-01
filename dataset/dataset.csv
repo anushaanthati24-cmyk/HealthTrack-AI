@@ -1,0 +1,41 @@
+Disease,Symptom_1,Symptom_2,Symptom_3,Symptom_4
+Flu,fever,cough,fatigue,body_pain
+Flu,fever,headache,chills,muscle_pain
+Flu,cough,fatigue,body_pain,chills
+Flu,fever,headache,fatigue,muscle_pain
+Flu,fever,cough,chills,headache
+Common Cold,sneezing,runny_nose,sore_throat,cough
+Common Cold,runny_nose,congestion,sneezing,cough
+Common Cold,sore_throat,cough,congestion,runny_nose
+Common Cold,sneezing,watery_eyes,runny_nose,congestion
+Common Cold,runny_nose,sneezing,cough,fatigue
+Migraine,headache,nausea,light_sensitivity,dizziness
+Migraine,headache,vomiting,light_sensitivity,fatigue
+Migraine,headache,dizziness,nausea,blurred_vision
+Migraine,headache,nausea,vomiting,light_sensitivity
+Migraine,headache,light_sensitivity,fatigue,dizziness
+Allergy,itchy_eyes,sneezing,watery_eyes,runny_nose
+Allergy,sneezing,itchy_nose,watery_eyes,itchy_eyes
+Allergy,runny_nose,itchy_eyes,sneezing,congestion
+Allergy,itchy_skin,rash,redness,swelling
+Allergy,sneezing,itchy_nose,rash,watery_eyes
+Throat Infection,fever,sore_throat,swollen_lymph_nodes,fatigue
+Throat Infection,sore_throat,fever,difficulty_swallowing,headache
+Throat Infection,throat_pain,fever,headache,fatigue
+Throat Infection,sore_throat,swollen_lymph_nodes,difficulty_swallowing,fever
+Throat Infection,fever,throat_pain,fatigue,body_pain
+Gastric Problem,stomach_pain,nausea,vomiting,bloating
+Gastric Problem,stomach_pain,bloating,indigestion,loss_of_appetite
+Gastric Problem,nausea,bloating,loss_of_appetite,indigestion
+Gastric Problem,stomach_pain,diarrhea,nausea,fatigue
+Gastric Problem,indigestion,bloating,stomach_pain,nausea
+Respiratory Condition,cough,wheezing,breathlessness,fatigue
+Respiratory Condition,cough,chest_discomfort,wheezing,fever
+Respiratory Condition,breathlessness,wheezing,fatigue,chest_discomfort
+Respiratory Condition,cough,breathlessness,fatigue,wheezing
+Respiratory Condition,wheezing,chest_discomfort,cough,fatigue
+General Weakness,fatigue,dizziness,weakness,loss_of_appetite
+General Weakness,weakness,fatigue,headache,body_pain
+General Weakness,dizziness,weakness,headache,fatigue
+General Weakness,fatigue,body_pain,weakness,loss_of_appetite
+General Weakness,weakness,dizziness,loss_of_appetite,fatigue
